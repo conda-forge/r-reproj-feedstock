@@ -3,7 +3,7 @@
 
 package:
   name: r-reproj
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: faf3222c555d2e686648e2b4ddd7da9e354db6b32b78269842047bce0b1e8e1b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
